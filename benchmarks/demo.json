@@ -1,0 +1,134 @@
+[
+  {
+    "group": "HotpotQA-style",
+    "question": "What does RAG combine?",
+    "answers": [
+      "document retrieval with text generation"
+    ],
+    "sources": [
+      "rag.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "HotpotQA-style",
+    "question": "What are the three NLI labels?",
+    "answers": [
+      "entailment, neutral and contradiction"
+    ],
+    "sources": [
+      "nli.txt"
+    ],
+    "split": "validation"
+  },
+  {
+    "group": "HotpotQA-style",
+    "question": "Which FAISS index performs exact inner product search?",
+    "answers": [
+      "IndexFlatIP"
+    ],
+    "sources": [
+      "faiss.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "HotpotQA-style",
+    "question": "How many dimensions do BGE-small-en-v1.5 embeddings have?",
+    "answers": [
+      "384"
+    ],
+    "sources": [
+      "encoder.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "HotpotQA-style",
+    "question": "What is the minimum cosine similarity for dense retrieval?",
+    "answers": [
+      "0.30"
+    ],
+    "sources": [
+      "retrieval.txt"
+    ],
+    "split": "validation"
+  },
+  {
+    "group": "Natural Questions-style",
+    "question": "How many passages does the MiniLM reranker retain?",
+    "answers": [
+      "five"
+    ],
+    "sources": [
+      "ranking.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "Natural Questions-style",
+    "question": "What is the definition of groundedness?",
+    "answers": [
+      "the fraction of supported claims among all scored claims"
+    ],
+    "sources": [
+      "scoring.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "Natural Questions-style",
+    "question": "Which language model does Ollama run for generation?",
+    "answers": [
+      "llama3.2:1b"
+    ],
+    "sources": [
+      "runtime.txt"
+    ],
+    "split": "validation"
+  },
+  {
+    "group": "Natural Questions-style",
+    "question": "How large is the overlap between chunks?",
+    "answers": [
+      "64 characters"
+    ],
+    "sources": [
+      "chunks.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "TriviaQA-style",
+    "question": "How many iterations are allowed for self-correction?",
+    "answers": [
+      "two"
+    ],
+    "sources": [
+      "revision.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "TriviaQA-style",
+    "question": "Which protocol streams pipeline progress?",
+    "answers": [
+      "Server-Sent Events"
+    ],
+    "sources": [
+      "api.txt"
+    ],
+    "split": "test"
+  },
+  {
+    "group": "TriviaQA-style",
+    "question": "Which file types can be uploaded?",
+    "answers": [
+      "PDF, DOCX and TXT"
+    ],
+    "sources": [
+      "formats.txt"
+    ],
+    "split": "validation"
+  }
+]

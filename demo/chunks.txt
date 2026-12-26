@@ -1,0 +1,1 @@
+The recursive character splitter uses a chunk size of 512 characters and an overlap of 64 characters. PDF pages are split separately.

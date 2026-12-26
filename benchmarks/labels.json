@@ -1,0 +1,14 @@
+[
+ ["validation","rag.txt","RAG was introduced in 2020.","SUPPORTED"],
+ ["validation","encoder.txt","BGE-small-en-v1.5 produces 512-dimensional vectors.","CONTRADICTED"],
+ ["validation","ranking.txt","The reranker was trained in India.","UNSUPPORTED"],
+ ["validation","chunks.txt","The splitter uses 64 characters of overlap.","SUPPORTED"],
+ ["validation","revision.txt","Self-correction is limited to five iterations.","CONTRADICTED"],
+ ["validation","api.txt","The application requires a password.","UNSUPPORTED"],
+ ["test","nli.txt","A passage is the premise in claim verification.","SUPPORTED"],
+ ["test","faiss.txt","IndexFlatIP performs exact inner product search.","SUPPORTED"],
+ ["test","formats.txt","The file size limit is 25 MB per document.","CONTRADICTED"],
+ ["test","runtime.txt","The generation temperature is 0.9.","CONTRADICTED"],
+ ["test","retrieval.txt","The retriever runs on a GPU.","UNSUPPORTED"],
+ ["test","scoring.txt","Groundedness is displayed in green.","UNSUPPORTED"]
+]

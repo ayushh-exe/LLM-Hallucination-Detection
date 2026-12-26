@@ -1,0 +1,1 @@
+Dense retrieval selects the ten nearest chunks. The minimum cosine similarity for dense retrieval is 0.30. Candidates below this threshold are discarded.

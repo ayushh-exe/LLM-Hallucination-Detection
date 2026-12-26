@@ -1,0 +1,94 @@
+# ====================================
+# Python Virtual Environments
+# ====================================
+.venv/
+venv/
+env/
+ENV/
+
+# ====================================
+# Python Cache
+# ====================================
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ====================================
+# AI Models and Model Weights
+# ====================================
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+*.ckpt
+.huggingface/
+
+# ====================================
+# Local Database and Vector Storage
+# ====================================
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.faiss
+*.index
+
+# ====================================
+# Frontend Dependencies and Builds
+# ====================================
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# ====================================
+# Environment Variables and Secrets
+# ====================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# ====================================
+# Private Documents and Uploads
+# ====================================
+uploads/
+*.pdf
+*.docx
+
+# ====================================
+# Logs and Temporary Files
+# ====================================
+*.log
+*.tmp
+*.temp
+logs/
+.cache/
+
+# ====================================
+# IDE and Operating System
+# ====================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ====================================
+# Archives
+# ====================================
+*.zip
+*.tar
+*.gz

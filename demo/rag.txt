@@ -1,0 +1,1 @@
+Retrieval-augmented generation (RAG) combines document retrieval with text generation. RAG was introduced in 2020. A retriever selects relevant passages and a generator uses those passages to answer a question.

@@ -1,0 +1,1 @@
+The BGE-small-en-v1.5 embedding model produces 384-dimensional vectors. Passage embeddings are normalised to unit length before indexing.

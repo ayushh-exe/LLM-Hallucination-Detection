@@ -1,0 +1,1 @@
+Self-correction begins below a groundedness score of 0.80. The correction loop is limited to two iterations. Each revision is verified again.

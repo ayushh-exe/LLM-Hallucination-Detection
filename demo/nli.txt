@@ -1,0 +1,1 @@
+Natural language inference (NLI) assesses the relation between a premise and a hypothesis. The three NLI labels are entailment, neutral and contradiction. In claim verification a passage is the premise and a claim is the hypothesis.

@@ -1,0 +1,1 @@
+FastAPI serves the application. Server-Sent Events (SSE) stream pipeline progress to the web interface.

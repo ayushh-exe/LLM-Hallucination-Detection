@@ -1,0 +1,1 @@
+Ollama runs the local language model llama3.2:1b for generation, claim extraction and correction. The generation temperature is 0.1.

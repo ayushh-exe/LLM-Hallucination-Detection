@@ -1,0 +1,1 @@
+Groundedness is the fraction of supported claims among all scored claims. The hallucination rate is one minus groundedness.

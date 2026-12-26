@@ -1,0 +1,1 @@
+FAISS IndexFlatIP performs exact inner product search. On L2-normalised vectors the inner product equals cosine similarity. FAISS can retrieve nearest neighbours from a vector index.

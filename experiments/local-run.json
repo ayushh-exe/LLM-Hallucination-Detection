@@ -1,0 +1,1912 @@
+{
+  "note": "Linux CPU, llama3.2:1b. Demo only. Post-hoc audits for both baselines. Single run per question and mode. The filtered replay holds claims fixed and only reruns retrieval and verification. This is not a second full generation run.",
+  "settings": {
+    "model": "llama3.2:1b",
+    "chunk_size": 512,
+    "overlap": 64,
+    "dense_k": 10,
+    "rerank_k": 5,
+    "similarity": 0.3,
+    "min_rerank": 0.0,
+    "temperature": 0.1,
+    "alpha": 0.2,
+    "beta": 0.65,
+    "gamma": 0.15,
+    "support": 0.6,
+    "contradiction": 0.5,
+    "min_evidence": 0.2,
+    "grounding": 0.8,
+    "loops": 2,
+    "dense_only_standard": false,
+    "sentence_nli": false,
+    "filter_negative": false
+  },
+  "summary": {
+    "standard": {
+      "n": 12,
+      "scored": 11,
+      "recall": 1,
+      "mrr": 1.0,
+      "em": 0.4166666666666667,
+      "f1": 0.6288359788359789,
+      "citation_precision": 0.5,
+      "groundedness": 0.18181818181818182,
+      "hallucination": 0.8181818181818182,
+      "latency_ms": 3775.3030833333332,
+      "total_ms": 8350.185083333334,
+      "abstention": 0.08333333333333333,
+      "failed": 0
+    },
+    "reranked": {
+      "n": 12,
+      "scored": 11,
+      "recall": 1,
+      "mrr": 1.0,
+      "em": 0.3333333333333333,
+      "f1": 0.5663359788359789,
+      "citation_precision": 0.4375,
+      "groundedness": 0.0,
+      "hallucination": 1.0,
+      "latency_ms": 2366.204166666667,
+      "total_ms": 6249.9365,
+      "abstention": 0.08333333333333333,
+      "failed": 0
+    },
+    "verified": {
+      "n": 12,
+      "scored": 11,
+      "recall": 1,
+      "mrr": 1.0,
+      "em": 0.3333333333333333,
+      "f1": 0.5663359788359789,
+      "citation_precision": 0.4375,
+      "groundedness": 0.0,
+      "hallucination": 1.0,
+      "latency_ms": 5036.259416666667,
+      "total_ms": 5036.259416666667,
+      "abstention": 0.08333333333333333,
+      "failed": 0
+    },
+    "corrected": {
+      "n": 12,
+      "scored": 11,
+      "recall": 1,
+      "mrr": 1.0,
+      "em": 0.3333333333333333,
+      "f1": 0.5663359788359789,
+      "citation_precision": 0.4375,
+      "groundedness": 0.0,
+      "hallucination": 1.0,
+      "latency_ms": 4853.473916666667,
+      "total_ms": 4853.473916666667,
+      "abstention": 0.08333333333333333,
+      "failed": 0
+    }
+  },
+  "rows": [
+    {
+      "mode": "standard",
+      "question": "What does RAG combine?",
+      "reference": [
+        "document retrieval with text generation"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "document retrieval with text generation",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 1,
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "latency_ms": 7841.132,
+        "total_ms": 12359.151,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "1560195f222747078a60472eb95a763a:66b47e680579:1"
+      ],
+      "verdicts": [
+        [
+          "RAG combines document retrieval with text generation.",
+          "SUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "What does RAG combine?",
+      "reference": [
+        "document retrieval with text generation"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "document retrieval with text generation",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3075.896,
+        "total_ms": 6428.203,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "1560195f222747078a60472eb95a763a:66b47e680579:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "RAG combines document retrieval with text generation.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "What does RAG combine?",
+      "reference": [
+        "document retrieval with text generation"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "document retrieval with text generation",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4211.957,
+        "total_ms": 4211.957,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "1560195f222747078a60472eb95a763a:66b47e680579:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "RAG combines document retrieval with text generation.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "What does RAG combine?",
+      "reference": [
+        "document retrieval with text generation"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "document retrieval with text generation",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4234.579,
+        "total_ms": 4234.579,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "1560195f222747078a60472eb95a763a:66b47e680579:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "RAG combines document retrieval with text generation.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "What are the three NLI labels?",
+      "reference": [
+        "entailment, neutral and contradiction"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "entailment, neutral, contradiction",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8571428571428571,
+        "citation_precision": 1,
+        "groundedness": 1.0,
+        "hallucination": 0.0,
+        "latency_ms": 4004.789,
+        "total_ms": 8997.26,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "The three NLI labels are entailment, neutral, and contradiction.",
+          "SUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "What are the three NLI labels?",
+      "reference": [
+        "entailment, neutral and contradiction"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "entailment, neutral, contradiction",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8571428571428571,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3322.461,
+        "total_ms": 7860.748,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The three NLI labels are entailment, neutral, and contradiction.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "What are the three NLI labels?",
+      "reference": [
+        "entailment, neutral and contradiction"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "entailment, neutral, contradiction",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8571428571428571,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 6387.189,
+        "total_ms": 6387.189,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The three NLI labels are entailment, neutral, and contradiction.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "What are the three NLI labels?",
+      "reference": [
+        "entailment, neutral and contradiction"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "entailment, neutral, contradiction",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8571428571428571,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5810.09,
+        "total_ms": 5810.09,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The three NLI labels are entailment, neutral, and contradiction.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "Which FAISS index performs exact inner product search?",
+      "reference": [
+        "IndexFlatIP"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "IndexFlatIP",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4185.216,
+        "total_ms": 9377.69,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "994d043ba16f48d694c9f4233d470b3b:89a7a8c312d0:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "IndexFlatIP is a FAISS index that performs exact inner product search.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "Which FAISS index performs exact inner product search?",
+      "reference": [
+        "IndexFlatIP"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "FAISS IndexFlatIP performs exact inner product search.",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.25,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2834.898,
+        "total_ms": 7279.503,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "994d043ba16f48d694c9f4233d470b3b:89a7a8c312d0:1",
+        "b35ed1361e124a95bdeb08d061401a4b:4c7319dc164f:1"
+      ],
+      "verdicts": [
+        [
+          "FAISS IndexFlatIP performs exact inner product search.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "Which FAISS index performs exact inner product search?",
+      "reference": [
+        "IndexFlatIP"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "FAISS IndexFlatIP performs exact inner product search.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.25,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4967.071,
+        "total_ms": 4967.071,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "994d043ba16f48d694c9f4233d470b3b:89a7a8c312d0:1",
+        "b35ed1361e124a95bdeb08d061401a4b:4c7319dc164f:1"
+      ],
+      "verdicts": [
+        [
+          "FAISS IndexFlatIP performs exact inner product search.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "Which FAISS index performs exact inner product search?",
+      "reference": [
+        "IndexFlatIP"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "FAISS IndexFlatIP performs exact inner product search.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.25,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4995.446,
+        "total_ms": 4995.446,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "994d043ba16f48d694c9f4233d470b3b:89a7a8c312d0:1",
+        "b35ed1361e124a95bdeb08d061401a4b:4c7319dc164f:1"
+      ],
+      "verdicts": [
+        [
+          "FAISS IndexFlatIP performs exact inner product search.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "How many dimensions do BGE-small-en-v1.5 embeddings have?",
+      "reference": [
+        "384"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "384",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3183.565,
+        "total_ms": 7883.796,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1",
+        "6d221781ded54bb686b3e0f81abcf7a1:64a3fc4ad184:1"
+      ],
+      "verdicts": [
+        [
+          "BGE-small-en-v1.5 embeddings have 384 dimensions.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "How many dimensions do BGE-small-en-v1.5 embeddings have?",
+      "reference": [
+        "384"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "384",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2181.085,
+        "total_ms": 6986.833,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1",
+        "6d221781ded54bb686b3e0f81abcf7a1:64a3fc4ad184:1"
+      ],
+      "verdicts": [
+        [
+          "BGE-small-en-v1.5 embeddings have 384 dimensions.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "How many dimensions do BGE-small-en-v1.5 embeddings have?",
+      "reference": [
+        "384"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "384",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5983.711,
+        "total_ms": 5983.711,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1",
+        "6d221781ded54bb686b3e0f81abcf7a1:64a3fc4ad184:1"
+      ],
+      "verdicts": [
+        [
+          "BGE-small-en-v1.5 embeddings have 384 dimensions.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "How many dimensions do BGE-small-en-v1.5 embeddings have?",
+      "reference": [
+        "384"
+      ],
+      "group": "HotpotQA-style",
+      "split": "test",
+      "answer": "384",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5619.056,
+        "total_ms": 5619.056,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1",
+        "6d221781ded54bb686b3e0f81abcf7a1:64a3fc4ad184:1"
+      ],
+      "verdicts": [
+        [
+          "BGE-small-en-v1.5 embeddings have 384 dimensions.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "What is the minimum cosine similarity for dense retrieval?",
+      "reference": [
+        "0.30"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "0.30",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2891.583,
+        "total_ms": 9481.393,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The cosine similarity between two vectors can be calculated using the formula: cosine similarity = (v1 \u00b7 v2) / (|v1| * |v2|).",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "What is the minimum cosine similarity for dense retrieval?",
+      "reference": [
+        "0.30"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "0.30",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2381.701,
+        "total_ms": 8005.192,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The cosine similarity between two vectors can be calculated using the formula: cosine similarity = (v1 \u00b7 v2) / (|v1| * |v2|).",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "What is the minimum cosine similarity for dense retrieval?",
+      "reference": [
+        "0.30"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "0.30",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 6638.348,
+        "total_ms": 6638.348,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The cosine similarity between two vectors can be calculated using the formula: cosine similarity = (v1 \u00b7 v2) / (|v1| * |v2|).",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "What is the minimum cosine similarity for dense retrieval?",
+      "reference": [
+        "0.30"
+      ],
+      "group": "HotpotQA-style",
+      "split": "validation",
+      "answer": "0.30",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 6955.801,
+        "total_ms": 6955.801,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The cosine similarity between two vectors can be calculated using the formula: cosine similarity = (v1 \u00b7 v2) / (|v1| * |v2|).",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "How many passages does the MiniLM reranker retain?",
+      "reference": [
+        "five"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "5",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3317.324,
+        "total_ms": 7610.592,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "f7a5522302c24931b18711670d6db813:361164ea576d:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The MiniLM reranker retains 5 passages.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "How many passages does the MiniLM reranker retain?",
+      "reference": [
+        "five"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "5",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 1483.282,
+        "total_ms": 5287.526,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "f7a5522302c24931b18711670d6db813:361164ea576d:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The MiniLM reranker retains 5 passages.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "How many passages does the MiniLM reranker retain?",
+      "reference": [
+        "five"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "5",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4487.67,
+        "total_ms": 4487.67,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "f7a5522302c24931b18711670d6db813:361164ea576d:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The MiniLM reranker retains 5 passages.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "How many passages does the MiniLM reranker retain?",
+      "reference": [
+        "five"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "5",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4486.776,
+        "total_ms": 4486.776,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "f7a5522302c24931b18711670d6db813:361164ea576d:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "The MiniLM reranker retains 5 passages.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "What is the definition of groundedness?",
+      "reference": [
+        "the fraction of supported claims among all scored claims"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "The fraction of supported claims among all scored claims.",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4405.301,
+        "total_ms": 9533.969,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "3c38933ea6684929853efda982028057:d0df3aa19ec8:1",
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "The fraction of supported claims among all scored claims.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "What is the definition of groundedness?",
+      "reference": [
+        "the fraction of supported claims among all scored claims"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "The fraction of supported claims among all scored claims.",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2728.031,
+        "total_ms": 6686.633,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "3c38933ea6684929853efda982028057:d0df3aa19ec8:1",
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "The fraction of supported claims among all scored claims.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "What is the definition of groundedness?",
+      "reference": [
+        "the fraction of supported claims among all scored claims"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "The fraction of supported claims among all scored claims.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5222.362,
+        "total_ms": 5222.362,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "3c38933ea6684929853efda982028057:d0df3aa19ec8:1",
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "The fraction of supported claims among all scored claims.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "What is the definition of groundedness?",
+      "reference": [
+        "the fraction of supported claims among all scored claims"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "The fraction of supported claims among all scored claims.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 1,
+        "f1": 1.0,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5039.799,
+        "total_ms": 5039.799,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "3c38933ea6684929853efda982028057:d0df3aa19ec8:1",
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "The fraction of supported claims among all scored claims.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "Which language model does Ollama run for generation?",
+      "reference": [
+        "llama3.2:1b"
+      ],
+      "group": "Natural Questions-style",
+      "split": "validation",
+      "answer": "Ollama runs the local language model llama3.2:1b for generation",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.2222222222222222,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5334.801,
+        "total_ms": 10870.539,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "69eebc456d8c4ccca05327dc382ca2af:98fb7c8eb81b:1",
+        "6d221781ded54bb686b3e0f81abcf7a1:64a3fc4ad184:1"
+      ],
+      "verdicts": [
+        [
+          "Ollama runs the local language model llama3.2:1b for generation",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "Which language model does Ollama run for generation?",
+      "reference": [
+        "llama3.2:1b"
+      ],
+      "group": "Natural Questions-style",
+      "split": "validation",
+      "answer": "Ollama runs the local language model llama3.2:1b for generation",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.2222222222222222,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2607.802,
+        "total_ms": 6953.16,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "69eebc456d8c4ccca05327dc382ca2af:98fb7c8eb81b:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "Ollama runs the local language model llama3.2:1b for generation",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "Which language model does Ollama run for generation?",
+      "reference": [
+        "llama3.2:1b"
+      ],
+      "group": "Natural Questions-style",
+      "split": "validation",
+      "answer": "Ollama runs the local language model llama3.2:1b for generation",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.2222222222222222,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 6029.23,
+        "total_ms": 6029.23,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "69eebc456d8c4ccca05327dc382ca2af:98fb7c8eb81b:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "Ollama runs the local language model llama3.2:1b for generation",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "Which language model does Ollama run for generation?",
+      "reference": [
+        "llama3.2:1b"
+      ],
+      "group": "Natural Questions-style",
+      "split": "validation",
+      "answer": "Ollama runs the local language model llama3.2:1b for generation",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.2222222222222222,
+        "citation_precision": 0.5,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 5918.562,
+        "total_ms": 5918.562,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "69eebc456d8c4ccca05327dc382ca2af:98fb7c8eb81b:1",
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1"
+      ],
+      "verdicts": [
+        [
+          "Ollama runs the local language model llama3.2:1b for generation",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "How large is the overlap between chunks?",
+      "reference": [
+        "64 characters"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "64",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3496.51,
+        "total_ms": 8259.575,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The overlap between chunks is 64.",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "How large is the overlap between chunks?",
+      "reference": [
+        "64 characters"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "64",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2341.395,
+        "total_ms": 5740.336,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The overlap between chunks is 64.",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "How large is the overlap between chunks?",
+      "reference": [
+        "64 characters"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "64",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4407.052,
+        "total_ms": 4407.052,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The overlap between chunks is 64.",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "How large is the overlap between chunks?",
+      "reference": [
+        "64 characters"
+      ],
+      "group": "Natural Questions-style",
+      "split": "test",
+      "answer": "64",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4142.003,
+        "total_ms": 4142.003,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "The overlap between chunks is 64.",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "How many iterations are allowed for self-correction?",
+      "reference": [
+        "two"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "2",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": 0,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2580.247,
+        "total_ms": 6014.682,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "d9cfbf27c8cd49c7b18bf4bcfd0fcfaa:ecf273e53720:1",
+        "6d221781ded54bb686b3e0f81abcf7a1:64a3fc4ad184:1"
+      ],
+      "verdicts": [
+        [
+          "1. 2",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "How many iterations are allowed for self-correction?",
+      "reference": [
+        "two"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "2",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 2141.328,
+        "total_ms": 5762.212,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "1. 2",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "How many iterations are allowed for self-correction?",
+      "reference": [
+        "two"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "2",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4524.652,
+        "total_ms": 4524.652,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "1. 2",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "How many iterations are allowed for self-correction?",
+      "reference": [
+        "two"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "2",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 4055.455,
+        "total_ms": 4055.455,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": [
+        [
+          "1. 2",
+          "UNSUPPORTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "Which protocol streams pipeline progress?",
+      "reference": [
+        "Server-Sent Events"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "Server-Sent Events (SSE)",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8,
+        "citation_precision": 0,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3917.341,
+        "total_ms": 9667.746,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "Server-Sent Events (SSE) is a protocol stream pipeline that allows for real-time data transfer.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "reranked",
+      "question": "Which protocol streams pipeline progress?",
+      "reference": [
+        "Server-Sent Events"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "Server-Sent Events (SSE)",
+      "post_hoc": true,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8,
+        "citation_precision": 0,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 3076.752,
+        "total_ms": 7789.073,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "Server-Sent Events (SSE) is a protocol stream pipeline that allows for real-time data transfer.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "verified",
+      "question": "Which protocol streams pipeline progress?",
+      "reference": [
+        "Server-Sent Events"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "Server-Sent Events (SSE)",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8,
+        "citation_precision": 0,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 7369.698,
+        "total_ms": 7369.698,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "Server-Sent Events (SSE) is a protocol stream pipeline that allows for real-time data transfer.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "corrected",
+      "question": "Which protocol streams pipeline progress?",
+      "reference": [
+        "Server-Sent Events"
+      ],
+      "group": "TriviaQA-style",
+      "split": "test",
+      "answer": "Server-Sent Events (SSE)",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.8,
+        "citation_precision": 0,
+        "groundedness": 0.0,
+        "hallucination": 1.0,
+        "latency_ms": 6795.444,
+        "total_ms": 6795.444,
+        "abstention": 0,
+        "failed": 0
+      },
+      "citations": [
+        "7dc25ed7a96c41f7b1e1d0f20100d020:547c81459f19:1"
+      ],
+      "verdicts": [
+        [
+          "Server-Sent Events (SSE) is a protocol stream pipeline that allows for real-time data transfer.",
+          "CONTRADICTED"
+        ]
+      ]
+    },
+    {
+      "mode": "standard",
+      "question": "Which file types can be uploaded?",
+      "reference": [
+        "PDF, DOCX and TXT"
+      ],
+      "group": "TriviaQA-style",
+      "split": "validation",
+      "answer": "The provided passages do not contain enough evidence to answer this question.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": null,
+        "hallucination": null,
+        "latency_ms": 145.828,
+        "total_ms": 145.828,
+        "abstention": 1,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": []
+    },
+    {
+      "mode": "reranked",
+      "question": "Which file types can be uploaded?",
+      "reference": [
+        "PDF, DOCX and TXT"
+      ],
+      "group": "TriviaQA-style",
+      "split": "validation",
+      "answer": "The provided passages do not contain enough evidence to answer this question.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": null,
+        "hallucination": null,
+        "latency_ms": 219.819,
+        "total_ms": 219.819,
+        "abstention": 1,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": []
+    },
+    {
+      "mode": "verified",
+      "question": "Which file types can be uploaded?",
+      "reference": [
+        "PDF, DOCX and TXT"
+      ],
+      "group": "TriviaQA-style",
+      "split": "validation",
+      "answer": "The provided passages do not contain enough evidence to answer this question.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": null,
+        "hallucination": null,
+        "latency_ms": 206.173,
+        "total_ms": 206.173,
+        "abstention": 1,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": []
+    },
+    {
+      "mode": "corrected",
+      "question": "Which file types can be uploaded?",
+      "reference": [
+        "PDF, DOCX and TXT"
+      ],
+      "group": "TriviaQA-style",
+      "split": "validation",
+      "answer": "The provided passages do not contain enough evidence to answer this question.",
+      "post_hoc": false,
+      "metrics": {
+        "recall": 1,
+        "mrr": 1.0,
+        "em": 0,
+        "f1": 0.0,
+        "citation_precision": null,
+        "groundedness": null,
+        "hallucination": null,
+        "latency_ms": 188.676,
+        "total_ms": 188.676,
+        "abstention": 1,
+        "failed": 0
+      },
+      "citations": [],
+      "verdicts": []
+    }
+  ],
+  "labels": {
+    "settings": {
+      "model": "llama3.2:1b",
+      "chunk_size": 512,
+      "overlap": 64,
+      "dense_k": 10,
+      "rerank_k": 5,
+      "similarity": 0.3,
+      "min_rerank": 0.0,
+      "temperature": 0.1,
+      "alpha": 0.2,
+      "beta": 0.65,
+      "gamma": 0.15,
+      "support": 0.6,
+      "contradiction": 0.5,
+      "min_evidence": 0.2,
+      "grounding": 0.8,
+      "loops": 2,
+      "dense_only_standard": false,
+      "sentence_nli": false,
+      "filter_negative": false
+    },
+    "validation": {
+      "accuracy": 0.8333333333333334,
+      "rows": [
+        {
+          "text": "RAG was introduced in 2020.",
+          "gold": "SUPPORTED",
+          "prediction": "SUPPORTED"
+        },
+        {
+          "text": "BGE-small-en-v1.5 produces 512-dimensional vectors.",
+          "gold": "CONTRADICTED",
+          "prediction": "CONTRADICTED"
+        },
+        {
+          "text": "The reranker was trained in India.",
+          "gold": "UNSUPPORTED",
+          "prediction": "UNSUPPORTED"
+        },
+        {
+          "text": "The splitter uses 64 characters of overlap.",
+          "gold": "SUPPORTED",
+          "prediction": "UNSUPPORTED"
+        },
+        {
+          "text": "Self-correction is limited to five iterations.",
+          "gold": "CONTRADICTED",
+          "prediction": "CONTRADICTED"
+        },
+        {
+          "text": "The application requires a password.",
+          "gold": "UNSUPPORTED",
+          "prediction": "UNSUPPORTED"
+        }
+      ]
+    },
+    "baseline": {
+      "accuracy": 1,
+      "rows": [
+        {
+          "text": "A passage is the premise in claim verification.",
+          "gold": "SUPPORTED",
+          "prediction": "SUPPORTED"
+        },
+        {
+          "text": "IndexFlatIP performs exact inner product search.",
+          "gold": "SUPPORTED",
+          "prediction": "SUPPORTED"
+        },
+        {
+          "text": "The file size limit is 25 MB per document.",
+          "gold": "CONTRADICTED",
+          "prediction": "CONTRADICTED"
+        },
+        {
+          "text": "The generation temperature is 0.9.",
+          "gold": "CONTRADICTED",
+          "prediction": "CONTRADICTED"
+        },
+        {
+          "text": "The retriever runs on a GPU.",
+          "gold": "UNSUPPORTED",
+          "prediction": "UNSUPPORTED"
+        },
+        {
+          "text": "Groundedness is displayed in green.",
+          "gold": "UNSUPPORTED",
+          "prediction": "UNSUPPORTED"
+        }
+      ]
+    },
+    "test": {
+      "accuracy": 1,
+      "rows": [
+        {
+          "text": "A passage is the premise in claim verification.",
+          "gold": "SUPPORTED",
+          "prediction": "SUPPORTED"
+        },
+        {
+          "text": "IndexFlatIP performs exact inner product search.",
+          "gold": "SUPPORTED",
+          "prediction": "SUPPORTED"
+        },
+        {
+          "text": "The file size limit is 25 MB per document.",
+          "gold": "CONTRADICTED",
+          "prediction": "CONTRADICTED"
+        },
+        {
+          "text": "The generation temperature is 0.9.",
+          "gold": "CONTRADICTED",
+          "prediction": "CONTRADICTED"
+        },
+        {
+          "text": "The retriever runs on a GPU.",
+          "gold": "UNSUPPORTED",
+          "prediction": "UNSUPPORTED"
+        },
+        {
+          "text": "Groundedness is displayed in green.",
+          "gold": "UNSUPPORTED",
+          "prediction": "UNSUPPORTED"
+        }
+      ]
+    }
+  },
+  "filtered_replay": [
+    {
+      "question": "What does RAG combine?",
+      "claims": [
+        {
+          "text": "RAG combines document retrieval with text generation."
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "What are the three NLI labels?",
+      "claims": [
+        {
+          "text": "The three NLI labels are entailment, neutral, and contradiction."
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "Which FAISS index performs exact inner product search?",
+      "claims": [
+        {
+          "text": "FAISS IndexFlatIP performs exact inner product search."
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "How many dimensions do BGE-small-en-v1.5 embeddings have?",
+      "claims": [
+        {
+          "text": "BGE-small-en-v1.5 embeddings have 384 dimensions."
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "What is the minimum cosine similarity for dense retrieval?",
+      "claims": [
+        {
+          "text": "The cosine similarity between two vectors can be calculated using the formula: cosine similarity = (v1 \u00b7 v2) / (|v1| * |v2|)."
+        }
+      ],
+      "filtered": [
+        "UNSUPPORTED"
+      ],
+      "groundedness": 0.0
+    },
+    {
+      "question": "How many passages does the MiniLM reranker retain?",
+      "claims": [
+        {
+          "text": "The MiniLM reranker retains 5 passages."
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "What is the definition of groundedness?",
+      "claims": [
+        {
+          "text": "The fraction of supported claims among all scored claims."
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "Which language model does Ollama run for generation?",
+      "claims": [
+        {
+          "text": "Ollama runs the local language model llama3.2:1b for generation"
+        }
+      ],
+      "filtered": [
+        "SUPPORTED"
+      ],
+      "groundedness": 1.0
+    },
+    {
+      "question": "How large is the overlap between chunks?",
+      "claims": [
+        {
+          "text": "The overlap between chunks is 64."
+        }
+      ],
+      "filtered": [
+        "UNSUPPORTED"
+      ],
+      "groundedness": 0.0
+    },
+    {
+      "question": "How many iterations are allowed for self-correction?",
+      "claims": [
+        {
+          "text": "1. 2"
+        }
+      ],
+      "filtered": [
+        "UNSUPPORTED"
+      ],
+      "groundedness": 0.0
+    },
+    {
+      "question": "Which protocol streams pipeline progress?",
+      "claims": [
+        {
+          "text": "Server-Sent Events (SSE) is a protocol stream pipeline that allows for real-time data transfer."
+        }
+      ],
+      "filtered": [
+        "UNSUPPORTED"
+      ],
+      "groundedness": 0.0
+    }
+  ],
+  "filtered_mean": 0.6363636363636364
+}

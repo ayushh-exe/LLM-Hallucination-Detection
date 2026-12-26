@@ -1,0 +1,1 @@
+The MiniLM cross-encoder reranks ten candidates and retains five passages. When the highest reranking score is below zero, the system abstains.
