@@ -260,12 +260,3 @@ The project includes **84 automated tests** covering ingestion, retrieval, scori
 - **Evaluation needs broader coverage.** The next study should use larger public QA samples, independently annotated generated claims and human checks of citation support.
 
 ---
-
-## Project team
-
-**Evidence-Grounded Retrieval-Augmented Generation with Claim-Level Hallucination Detection using Ollama-Based Large Language Models and Natural Language Inference**
-
-B.Tech. in Computer Science and Engineering · Graphic Era Deemed to be University, Dehradun · 2026–27
-
-**Team MP2026CSE57** · Nandan Garg · Pranav Bansal · Ayush Juyal · Avish Pradhan  
-**Faculty guide** · Dr. Shailendra Narayan Singh, Professor
